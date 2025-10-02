@@ -1,0 +1,64 @@
+NOTAS DE DESARROLLO - REPOSITORIO TEST
+=====================================
+
+Fecha: 1 de Octubre, 2025
+Autor: Dovaskul
+Proyecto: Test Repository
+
+OBJETIVOS DEL REPOSITORIO:
+-------------------------
+- Experimentar con comandos Git avanzados
+- Probar diferentes tipos de archivos (JSON, YAML, TXT, MD)
+- Testear flujos de trabajo con GitHub CLI
+- Practicar automatización de tareas
+
+COMANDOS UTILIZADOS:
+-------------------
+1. gh repo create test-repo --public --description "Repositorio de pruebas"
+2. git clone https://github.com/Dovaskul/test-repo.git
+3. Creación automática de archivos
+4. git add . && git commit -m "mensaje"
+5. git push origin main
+
+ESTRUCTURA DE ARCHIVOS:
+----------------------
+README.md           - Documentación principal
+datos-prueba.json   - Datos de ejemplo en formato JSON
+configuracion.yaml  - Configuración en formato YAML
+notas-desarrollo.txt - Este archivo de notas
+
+TODO LIST:
+---------
+[x] Crear repositorio vacío
+[x] Clonar localmente
+[x] Añadir 4 documentos test
+[ ] Hacer commit y push
+[ ] Verificar en GitHub
+[ ] Probar comandos adicionales
+[ ] Experimentar con branches
+[ ] Testear merge requests
+
+NOTAS TÉCNICAS:
+--------------
+- GitHub CLI instalado correctamente
+- Autenticación configurada para usuario Dovaskul
+- Repositorio público para facilitar testing
+- Sin archivos .gitignore necesarios para este test
+
+PRÓXIMOS EXPERIMENTOS:
+---------------------
+1. Crear y cambiar entre branches
+2. Hacer merge de cambios
+3. Probar resolución de conflictos
+4. Testear GitHub Actions
+5. Experimentar con releases y tags
+
+OBSERVACIONES:
+-------------
+- El repositorio se creó vacío exitosamente
+- La clonación funcionó sin problemas
+- Los archivos se están creando correctamente
+- Ready para hacer el primer commit
+
+---
+Fin de notas - Archivo generado automáticamente

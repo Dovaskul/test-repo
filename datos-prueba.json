@@ -1,0 +1,49 @@
+{
+  "proyecto": {
+    "nombre": "Test Repository",
+    "version": "1.0.0",
+    "descripcion": "Repositorio de pruebas para testing",
+    "autor": "Dovaskul",
+    "fecha_creacion": "2025-10-01"
+  },
+  "configuracion": {
+    "debug": true,
+    "entorno": "desarrollo",
+    "puerto": 3000,
+    "base_datos": {
+      "tipo": "sqlite",
+      "archivo": "test.db"
+    }
+  },
+  "usuarios_test": [
+    {
+      "id": 1,
+      "nombre": "Usuario Test 1",
+      "email": "test1@ejemplo.com",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "Usuario Test 2", 
+      "email": "test2@ejemplo.com",
+      "activo": false
+    },
+    {
+      "id": 3,
+      "nombre": "Usuario Test 3",
+      "email": "test3@ejemplo.com",
+      "activo": true
+    }
+  ],
+  "caracteristicas": [
+    "Git integration",
+    "GitHub workflow",
+    "Automated testing",
+    "Documentation"
+  ],
+  "metadatos": {
+    "version_git": "2.40.0",
+    "plataforma": "Windows",
+    "herramientas": ["GitHub CLI", "PowerShell", "VS Code"]
+  }
+}

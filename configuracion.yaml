@@ -1,0 +1,60 @@
+# Configuración de prueba para el repositorio test
+---
+aplicacion:
+  nombre: "Test App"
+  version: "1.0.0"
+  entorno: "desarrollo"
+  
+servidor:
+  host: "localhost"
+  puerto: 8080
+  ssl: false
+  timeout: 30
+
+base_datos:
+  driver: "sqlite"
+  host: "localhost"
+  puerto: 5432
+  nombre: "test_db"
+  usuario: "test_user"
+  conexiones_max: 10
+
+logging:
+  nivel: "DEBUG"
+  archivo: "logs/app.log"
+  rotacion: true
+  tamano_max: "10MB"
+
+caracteristicas:
+  - autenticacion
+  - cache
+  - metricas
+  - monitoring
+
+integraciones:
+  github:
+    habilitado: true
+    webhook_url: "https://api.github.com/webhooks"
+  
+  slack:
+    habilitado: false
+    canal: "#desarrollo"
+    
+  email:
+    habilitado: true
+    smtp_server: "smtp.gmail.com"
+    puerto: 587
+
+testing:
+  framework: "pytest"
+  cobertura_minima: 80
+  reportes:
+    formato: "html"
+    directorio: "reports/"
+
+# Variables de entorno de prueba
+env_variables:
+  DEBUG: true
+  LOG_LEVEL: "info"
+  API_KEY: "test-key-123"
+  SECRET_TOKEN: "secret-token-456"
